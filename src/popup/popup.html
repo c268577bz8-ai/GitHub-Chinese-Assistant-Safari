@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub 中文助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <div class="mark">中</div>
+      <div>
+        <h1>GitHub 中文助手</h1>
+        <p>GitHub · Copilot 网页汉化</p>
+      </div>
+    </header>
+    <section class="status">
+      <div>
+        <strong>GitHub 页面翻译</strong>
+        <small id="statusText">正在读取状态…</small>
+      </div>
+      <label class="switch">
+        <input aria-label="启用中文翻译" id="enabled" type="checkbox">
+        <span class="slider"></span>
+      </label>
+    </section>
+    <p class="note">中文原位显示。悬停在常用按钮上可查看英文，关闭开关可恢复原文。</p>
+    <footer>本地词典 · 不发送页面内容</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

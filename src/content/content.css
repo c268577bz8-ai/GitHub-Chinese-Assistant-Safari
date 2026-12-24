@@ -1,0 +1,15 @@
+[data-gca-tip] {
+  position: fixed;
+  z-index: 2147483647;
+  max-width: min(300px, 90vw);
+  box-sizing: border-box;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #24292f;
+  color: white;
+  font: 12px/1.5 -apple-system, sans-serif;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  box-shadow: 0 2px 8px #0002;
+}

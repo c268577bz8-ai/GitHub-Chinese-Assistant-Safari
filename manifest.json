@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub 中文助手",
+  "version": "1.1.0",
+  "description": "GitHub 与 Gist 的本地中文界面翻译（含 GitHub Copilot 网页控件）",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://gist.github.com/*"
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "GitHub 中文助手"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*",
+        "https://gist.github.com/*"
+      ],
+      "js": [
+        "src/translation/dictionary.js",
+        "src/content/content.js"
+      ],
+      "css": [
+        "src/content/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
