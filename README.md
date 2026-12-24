@@ -4,7 +4,7 @@ GitHub 中文助手是一款用于 Safari 的 GitHub 界面汉化扩展。它使
 
 覆盖仓库、Issues、Pull requests、Actions、设置、搜索、通知、Gist 和 Copilot 等常见界面。当前为 1.1.0 临时测试版。
 
-[下载 Safari 临时测试包](GitHub-Chinese-Assistant-Safari-Test-v1.1.0.zip)
+[下载 Safari 临时测试包](downloads/GitHub-Chinese-Assistant-Safari-Test-v1.1.0.zip)
 
 ## 不用 Xcode，直接在 Mac 上测试
 
@@ -28,3 +28,14 @@ Apple 官方说明：https://developer.apple.com/documentation/safariservices/ru
 - 本地词典包含 932 条记录，覆盖仓库、问题、合并请求、工作流、设置、搜索、通知、Gist 和 Copilot 等常用界面。支持部分带数量和时间的文字、搜索框提示、动态加载控件。
 - 仅申请原有的本地存储和两个站点的访问权限，不调用在线翻译服务。尽量避开代码、文件名、Markdown 正文、评论和用户输入。遇到误译或操作异常可暂停翻译并刷新页面。
 - 已在 macOS WKWebView 上用模拟控件和五份公开页面静态快照检查翻译与恢复。未在 Safari 中安装或验证登录态页面。词典外文案、部分拆分文本和特殊控件可能仍显示英文，少数固定宽度控件仍可能截断。
+
+## 文件结构
+
+| 路径 | 用途 |
+| --- | --- |
+| `downloads/` | Safari 临时测试包 |
+| `manifest.json` | 扩展清单，与 `src/` 保持同级 |
+| `src/content/` | 页面内容脚本 |
+| `src/popup/` | 插件弹窗 |
+| `src/translation/` | 翻译相关文件 |
+| `README.md` | 项目介绍和使用说明 |
