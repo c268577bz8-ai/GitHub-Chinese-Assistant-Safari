@@ -1,5 +1,11 @@
 # GitHub 中文助手 · Safari 临时测试版 1.1.0
 
+GitHub 中文助手是一款用于 Safari 的 GitHub 界面汉化扩展。它使用本地词典将常见界面文字原位显示为中文，部分按钮和链接可悬停查看英文。
+
+覆盖仓库、Issues、Pull requests、Actions、设置、搜索、通知、Gist 和 Copilot 等常见界面。当前为 1.1.0 临时测试版。
+
+[下载 Safari 临时测试包](GitHub-Chinese-Assistant-Safari-Test-v1.1.0.zip)
+
 ## 不用 Xcode，直接在 Mac 上测试
 
 需要 macOS 上的 Safari 18.4 或更高版本（较老版本可能没有此入口）。
